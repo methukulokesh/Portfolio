@@ -1,0 +1,84 @@
+﻿
+> portfolio-lokesh-sai@0.0.0 build
+> vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 28 modules transformed.
+node.exe : [31mx[39m Build 
+failed in 670ms
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpeci    fied: 
+([31mx[39    m Build 
+failed in     670ms:String) 
+[]    , RemoteException
+    + FullyQualifiedE    
+rrorId : NativeCo    
+mmandError
+ 
+[31merror during build:
+[31msrc/constants/index.js 
+(30:35): Expression 
+expected[31m
+file: [36mC:/Portfolio/src/c
+onstants/index.js:30:35[31m
+[33m
+28:   { name: "C++", icon: "h
+ttps://cdn.jsdelivr.net/gh/de
+vicons/devicon@latest/icons/c
+plusplus/cplusplus-original.s
+vg", ...
+29:   { name: "SQL", icon: "h
+ttps://cdn.jsdelivr.net/gh/de
+vicons/devicon@latest/icons/m
+ysql/mysql-original.svg", 
+category...
+30:   { name: "Data 
+Structures", icon: <Database 
+/>, category: "Programming & 
+CS Fundamentals" },
+                             
+          ^
+31:   { name: "Algorithms", 
+icon: <Code2 />, category: 
+"Programming & CS 
+Fundamentals" },
+32:   { name: "Pandas & 
+NumPy", icon: "https://cdn.js
+delivr.net/gh/devicons/devico
+n@latest/icons/pandas/pandas-
+original.s...
+[31m
+    at getRollupError (file:/
+//C:/Portfolio/node_modules/r
+ollup/dist/es/shared/parseAst
+.js:402:41)
+    at ParseError.initialise 
+(file:///C:/Portfolio/node_mo
+dules/rollup/dist/es/shared/n
+ode-entry.js:14465:28)
+    at convertNode (file:///C
+:/Portfolio/node_modules/roll
+up/dist/es/shared/node-entry.
+js:16437:10)
+    at convertProgram (file:/
+//C:/Portfolio/node_modules/r
+ollup/dist/es/shared/node-ent
+ry.js:15677:12)
+    at Module.setSource (file
+:///C:/Portfolio/node_modules
+/rollup/dist/es/shared/node-e
+ntry.js:17392:24)
+    at async 
+ModuleLoader.addModuleSource 
+(file:///C:/Portfolio/node_mo
+dules/rollup/dist/es/shared/n
+ode-entry.js:21501:13)[39m
